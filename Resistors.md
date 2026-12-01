@@ -1,4 +1,5 @@
 # Resistor
+R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
 ## 10^0
 1
 2.2
